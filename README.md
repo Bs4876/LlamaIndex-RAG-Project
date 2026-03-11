@@ -27,15 +27,15 @@
 
 ### 1. שליפת נתונים מובנים וניתוב חכם (Data Extraction & Routing)
 המערכת מזהה בקשה לרשימה, מנתבת את השאלה למסלול ה-Structured, ושולפת את המידע מקובץ ה-JSON:
-![Structured Data](./images/1_structured_data.png)
+![Structured Data](images/1_structured_data.png)
 
 ### 2. מניעת הזיות (Hallucination Prevention)
 כאשר המידע לא קיים במסמכים (Pinecone או JSON), ה-Agent לא ממציא תשובה, אלא מודיע במפורש שהמידע חסר:
-![Hallucination Prevention](./images/2_hallucination_prevention.png)
+![Hallucination Prevention](images/2_hallucination_prevention.png)
 
 ### 3. חיפוש וקטורי ותרגום חוצה-שפות (Cross-Lingual Vector RAG)
 המערכת יודעת לקבל שאלה באנגלית, לאתר את הווקטורים המתאימים ב-Pinecone, ולתרגם את התשובה לעברית תקנית בהתאם להנחיות ה-System Prompt:
-![Vector Search and Translation](./images/3_vector_translation.png)
+![Vector Search and Translation](images/3_vector_translation.png)
 
 ---
 
